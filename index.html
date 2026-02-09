@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MLBB Top Up</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+
+<header>
+  <h1>MLBB TOP UP</h1>
+  <nav>
+    <button data-page="home">Home</button>
+    <button data-page="topup">Top Up</button>
+    <button data-page="orders">Cek Pesanan</button>
+    <button id="logoutBtn">Logout</button>
+  </nav>
+</header>
+
+<main>
+  <!-- HOME -->
+  <section id="home" class="active">
+    <h2>Event Mobile Legends</h2>
+    <div class="event">🎉 Bonus Diamond Mingguan</div>
+    <div class="event">🔥 Skin Epic Event</div>
+  </section>
+
+  <!-- LOGIN -->
+  <section id="login">
+    <h2>Login</h2>
+    <input id="email" placeholder="Email">
+    <input id="password" type="password" placeholder="Password">
+    <button id="loginBtn">Login</button>
+    <button id="registerBtn">Register</button>
+  </section>
+
+  <!-- TOP UP -->
+  <section id="topup">
+    <h2>Top Up Diamond</h2>
+    <input id="uid" placeholder="User ID">
+    <input id="zone" placeholder="Zone ID">
+
+    <div class="nominal">
+      <button data-d="50" data-p="15000">50 💎</button>
+      <button data-d="100" data-p="28000">100 💎</button>
+      <button data-d="200" data-p="55000">200 💎</button>
+    </div>
+
+    <div id="summary">Pilih nominal</div>
+    <button id="payBtn">Bayar Sekarang</button>
+  </section>
+
+  <!-- ORDERS -->
+  <section id="orders">
+    <h2>Riwayat Pesanan</h2>
+    <ul id="orderList"></ul>
+  </section>
+</main>
+
+</body>
+</html>
